@@ -1,11 +1,6 @@
 {
   "carla-fernandez": [
     {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/carla-fernandez.png"
-    },
-    {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
       "image": "/history/2026-09-01/carla-fernandez.png"
@@ -59,14 +54,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/carla-fernandez.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/carla-fernandez.png"
     }
   ],
   "sanchez-kane": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/sanchez-kane.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -121,14 +116,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/sanchez-kane.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/sanchez-kane.png"
     }
   ],
   "yakampot": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/yakampot.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -183,14 +178,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/yakampot.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/yakampot.png"
     }
   ],
   "lorena-saravia": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/lorena-saravia.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -245,14 +240,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/lorena-saravia.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/lorena-saravia.png"
     }
   ],
   "julia-y-renata": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/julia-y-renata.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -307,14 +302,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/julia-y-renata.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/julia-y-renata.png"
     }
   ],
   "benito-santos": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/benito-santos.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -369,14 +364,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/benito-santos.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/benito-santos.png"
     }
   ],
   "pineda-covalin": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/pineda-covalin.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -431,14 +426,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/pineda-covalin.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/pineda-covalin.png"
     }
   ],
   "dior": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/dior.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -493,14 +488,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/dior.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/dior.png"
     }
   ],
   "louis-vuitton": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/louis-vuitton.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -555,14 +550,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/louis-vuitton.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/louis-vuitton.png"
     }
   ],
   "hermes": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/hermes.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -617,14 +612,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/hermes.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/hermes.png"
     }
   ],
   "gucci": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/gucci.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -679,14 +674,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/gucci.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/gucci.png"
     }
   ],
   "saint-laurent": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/saint-laurent.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -741,14 +736,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/saint-laurent.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/saint-laurent.png"
     }
   ],
   "prada": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/prada.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -803,14 +798,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/prada.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/prada.png"
     }
   ],
   "loro-piana": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/loro-piana.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -865,14 +860,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/loro-piana.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/loro-piana.png"
     }
   ],
   "fendi": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/fendi.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -927,14 +922,14 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/fendi.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/fendi.png"
     }
   ],
   "coco-loco": [
-    {
-      "date": "2026-08-25",
-      "label": "25 Aug 2026",
-      "image": "/history/2026-08-25/coco-loco.png"
-    },
     {
       "date": "2026-09-01",
       "label": "01 Sept 2026",
@@ -989,6 +984,11 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/coco-loco.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/coco-loco.png"
     }
   ],
   "santiago-sierra-soler": [
@@ -1041,6 +1041,11 @@
       "date": "2026-11-24",
       "label": "24 Nov 2026",
       "image": "/history/2026-11-24/santiago-sierra-soler.png"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01 Dec 2026",
+      "image": "/history/2026-12-01/santiago-sierra-soler.png"
     }
   ]
 }
